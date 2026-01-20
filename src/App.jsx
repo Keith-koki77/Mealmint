@@ -5,6 +5,7 @@ import Features from './components/Features';
 import JoinWaitlist from './components/JoinWaitlistForm';
 import Footer from './components/Footer';
 import JoinWaitlistForm from './components/JoinWaitlistForm';
+import NarrativeStory from './components/NarrativeStory';
 
 function App() {
   useEffect(() => {
@@ -39,6 +40,7 @@ return (
       <Hero />
       <HowItWorks />
       <Features />
+      <NarrativeStory />
       <div id='join-form'>
         <JoinWaitlistForm />
       </div>

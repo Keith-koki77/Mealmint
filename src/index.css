@@ -1,7 +1,28 @@
+/* 1. External font imports MUST be at the absolute top */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* 2. Standard Tailwind v4 Import */
 @import "tailwindcss";
 
+/* 3. Theme Configuration */
 @theme {
-    --color-primary: #2FBF71;   /* Green */
-    --color-secondary: #E63946; /* Red */
-    --color-tertiary: #1F2933;  /* Dark Blue/Gray */ 
+  /* Font Family - Setting Poppins as the default sans font */
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand Colors from Mealmint Deck */
+  --color-primary: #00BA51;   /* Correct Mealmint Green */
+  --color-secondary: #FF3D00; /* Correct Mealmint Orange/Red */
+  --color-tertiary: #0A0A0A;  /* Deep Professional Black */
+}
+
+/* 4. Base Styles */
+@layer base {
+  body {
+    @apply font-sans antialiased bg-white text-tertiary;
+  }
+
+  /* Optional: Smooth scrolling for the "Join" buttons */
+  html {
+    scroll-behavior: smooth;
+  }
 }
