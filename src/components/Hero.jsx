@@ -125,7 +125,7 @@ const Hero = () => {
                   <Zap size={20} fill="currentColor" />
                 </div>
                 <div>
-                  <p className="text-[10px] text-gray-400 font-bold uppercase leading-none mb-1">Automated Cashback [cite: 60]</p>
+                  <p className="text-[10px] text-gray-400 font-bold uppercase leading-none mb-1">Automated Cashback</p>
                   <p className="text-xl font-black text-tertiary leading-none">+$12.50</p>
                 </div>
               </div>
