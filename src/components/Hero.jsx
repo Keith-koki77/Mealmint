@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronRight, ShieldCheck, Zap } from 'lucide-react';
+import { ChevronRight, ShieldCheck, Zap, Globe } from 'lucide-react';
 
 const Hero = () => {
   const [email, setEmail] = useState('');
@@ -9,14 +9,10 @@ const Hero = () => {
     const formSection = document.getElementById('join-form');
     if (formSection) {
       formSection.scrollIntoView({ behavior: 'smooth' });
-      // Small delay to allow scroll, then focus the main form
+      // Delay to allow scroll, then focus the main form email input
       setTimeout(() => {
-        const emailInput = document.getElementsByName('email')[1]; // Focus the second email input in the main form
-        if (emailInput) {
-          emailInput.focus();
-          // Pre-fill the email if you want to pass state, 
-          // but for now, simple focus works best.
-        }
+        const emailInput = document.getElementsByName('email')[1]; 
+        if (emailInput) emailInput.focus();
       }, 800);
     }
   };
@@ -38,7 +34,9 @@ const Hero = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary"></span>
             </span>
-            <span className="text-[10px] font-black text-gray-500 uppercase tracking-widest">Live in Beta 2026</span>
+            <span className="text-[10px] font-black text-gray-500 uppercase tracking-widest italic">
+              Innovative & Collaborative
+            </span>
           </div>
 
           <h1 className="text-6xl md:text-8xl font-black text-tertiary leading-[0.9] mb-8">
@@ -46,9 +44,15 @@ const Hero = () => {
             <span className="text-primary italic">GET PAID.</span>
           </h1>
           
-          <p className="text-xl text-gray-500 mb-10 max-w-lg font-medium leading-relaxed">
-            The rewards platform that requires <span className="text-tertiary font-bold underline decoration-primary">no apps</span>. Link your card, dine out, and earn cashback automatically.
-          </p>
+          <div className="space-y-4 mb-10">
+            <h2 className="text-xl font-bold text-tertiary uppercase tracking-tight">
+              Visa-Led Merchant Rewards Infrastructure for Africa 
+            </h2>
+            <p className="text-xl text-gray-500 max-w-lg font-medium leading-relaxed">
+              Turning everyday card payments into loyalty and growth for merchants. 
+              Visa-powered rewards that drive repeat spend for restaurants and lifestyle merchants.
+            </p>
+          </div>
 
           <form onSubmit={handleInitialSubmit} className="flex flex-col sm:flex-row gap-3 p-2 bg-white rounded-2xl border border-gray-100 max-w-xl shadow-2xl mb-8">
             <input 
@@ -66,13 +70,17 @@ const Hero = () => {
           </form>
           
           <div className="flex flex-wrap gap-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-gray-400 uppercase tracking-widest">
+            <div className="flex items-center gap-2 text-[10px] font-black text-gray-400 uppercase tracking-[0.15em]">
               <ShieldCheck size={16} className="text-primary" />
-              Visa Secured
+              Visa-Native Layer
             </div>
-            <div className="flex items-center gap-2 text-xs font-bold text-gray-400 uppercase tracking-widest">
+            <div className="flex items-center gap-2 text-[10px] font-black text-gray-400 uppercase tracking-[0.15em]">
               <Zap size={16} className="text-secondary" />
-              Instant Payouts
+              No Hardware Dependency
+            </div>
+            <div className="flex items-center gap-2 text-[10px] font-black text-gray-400 uppercase tracking-[0.15em]">
+              <Globe size={16} className="text-tertiary" />
+              Nairobi, Kenya 
             </div>
           </div>
         </div>
@@ -81,13 +89,11 @@ const Hero = () => {
         <div className="relative perspective-1000">
           <div className="relative z-10 w-full aspect-square bg-gradient-to-br from-gray-50 to-white rounded-[4rem] flex items-center justify-center border border-gray-100 shadow-inner">
             
-            {/* The "Mealmint" Card */}
             <div className="relative group cursor-pointer">
               {/* Card Shadow/Glow */}
               <div className="absolute inset-0 bg-primary/20 blur-3xl rounded-2xl group-hover:bg-secondary/20 transition-colors duration-700"></div>
               
               <div className="relative bg-tertiary w-80 h-48 rounded-2xl shadow-2xl p-6 text-white flex flex-col justify-between transform rotate-[-6deg] group-hover:rotate-0 group-hover:scale-105 transition-all duration-500 border border-white/10 overflow-hidden">
-                {/* Glossy Overlay */}
                 <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-tr from-transparent via-white/5 to-transparent"></div>
                 
                 <div className="flex justify-between items-start">
@@ -103,8 +109,8 @@ const Hero = () => {
 
                 <div className="flex justify-between items-end">
                   <div className="flex flex-col">
-                    <span className="text-[8px] uppercase tracking-widest opacity-50 mb-1">Card Holder</span>
-                    <span className="text-xs font-bold tracking-widest uppercase">Early Adopter</span>
+                    <span className="text-[8px] uppercase tracking-widest opacity-50 mb-1">Visa Rewards Layer</span>
+                    <span className="text-xs font-bold tracking-widest uppercase italic">Innovative & Collaborative</span>
                   </div>
                   <div className="flex -space-x-3">
                     <div className="w-10 h-10 rounded-full bg-primary/90 backdrop-blur-sm border border-white/20"></div>
@@ -119,19 +125,17 @@ const Hero = () => {
                   <Zap size={20} fill="currentColor" />
                 </div>
                 <div>
-                  <p className="text-[10px] text-gray-400 font-bold uppercase leading-none mb-1">Cashback Received</p>
+                  <p className="text-[10px] text-gray-400 font-bold uppercase leading-none mb-1">Automated Cashback [cite: 60]</p>
                   <p className="text-xl font-black text-tertiary leading-none">+$12.50</p>
                 </div>
               </div>
 
-              {/* Status Indicator */}
               <div className="absolute -bottom-6 -left-4 bg-tertiary text-white px-4 py-2 rounded-lg text-[10px] font-black uppercase tracking-[0.2em] shadow-xl">
                 Linked & Active
               </div>
             </div>
           </div>
           
-          {/* Background Circles */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] border border-gray-100 rounded-full -z-10"></div>
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140%] h-[140%] border border-gray-50 rounded-full -z-20"></div>
         </div>
