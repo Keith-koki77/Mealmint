@@ -47,7 +47,7 @@ const HowItWorks = () => {
                 <Step 
                   number="02" 
                   title="Pay Normally" 
-                  desc="Discover nearby offers and pay with your card as usual. No QR codes, no apps to open, and no staff training required." 
+                  desc="Discover nearby offers and pay with your card as usual. No QR codes, and no apps to open." 
                   icon={<CreditCard className="text-primary" />}
                 />
                 <Step 

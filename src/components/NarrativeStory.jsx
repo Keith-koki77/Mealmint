@@ -31,10 +31,10 @@ const NarrativeStory = () => {
             </h3>
             <div className="space-y-6 text-gray-500 font-medium text-lg leading-relaxed">
               <p>
-                In Nairobi, we spend our lives at our favorite spots—the morning cafe in Westlands, the Friday lunch in Kilimani, the weekend dinner in Karen. But currently, the rewards for that loyalty are <strong>fragmented and inconvenient.</strong>
+                In Nairobi, we spend our lives at our favorite spots, the morning cafe in Westlands, the Friday lunch in Kilimani, the weekend dinner in Karen. But currently, the rewards for that loyalty are <strong>fragmented and inconvenient.</strong>
               </p>
               <p>
-                You’re tired of carrying a wallet full of half-stamped paper cards you always forget, or downloading ten different apps that just track your data without giving back. <strong>Card usage currently has no immediate benefit</strong>—until now.
+                You’re tired of carrying a wallet full of half-stamped paper cards you always forget, or downloading ten different apps that just track your data without giving back. <strong>Card usage currently has no immediate benefit</strong> but until now.
               </p>
               <p className="text-tertiary font-bold">
                 With Mealmint, your Visa card becomes your ticket to automatic cashback. No scanning, no asking, just living.
@@ -52,7 +52,7 @@ const NarrativeStory = () => {
             </h3>
             <div className="space-y-6 text-gray-500 font-medium text-lg leading-relaxed">
               <p>
-                As a merchant, your biggest expense isn't ingredients—it's <strong>customer acquisition</strong>You watch hundreds of people walk through your doors, pay, and leave. You don't know their names, their favorite dishes, or if they’ll ever come back. <strong>You are losing repeat business</strong> every single day.
+                As a merchant, your biggest expense isn't ingredients.it's <strong>customer acquisition.</strong> You watch hundreds of people walk through your doors, pay, and leave. You don't know their names, their favorite dishes, or if they’ll ever come back. <strong>You are losing repeat business</strong> every single day.
               </p>
               <p>
                 Traditional discounts hurt your margins and give you zero data in return. You’re operating in the dark, unable to <strong>measure the ROI</strong> of your marketing efforts.
